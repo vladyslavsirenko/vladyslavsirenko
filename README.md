@@ -2,7 +2,9 @@
 
 Detail-oriented IT professional with a background in QA, currently expanding my hands-on expertise in IT infrastructure, Windows Server administration, and Identity & Access Management (IAM).
 
-📚 **Currently studying:** Google Cybersecurity Professional Certificate (Expected Dec 2026), CompTIA Security+ SY0-701 (Expected Q1 2027).
+📚 **Currently studying:** 
+- Google Cybersecurity Professional Certificate (Expected Dec 2026)
+- CompTIA Security+ SY0-701 (Expected Q1 2027).
 
 🔍 **Current focus:** Configuring Cloud Identity (Microsoft Entra ID & Conditional Access) after completing PowerShell JML automation in Active Directory.
 
