@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.gif" alt="Vladyslav Sirenko - IT Operations and IAM Portfolio" />
+  <img src="./assets/banner.png" alt="Vladyslav Sirenko - IT Operations and IAM Portfolio" />
 </p>
 
 **QA Technician** in **Warsaw, Poland** (English C1) transitioning into **IT Support & Junior IAM**. Hands-on daily experience with Jira, log analysis, OS and hardware troubleshooting, backed by documented AD, PowerShell, and Entra ID labs.
