@@ -1,27 +1,17 @@
 <p align="center">
-  <img src="./assets/header.gif" alt="Vladyslav Sirenko — IT Support, IT Operations & Junior IAM" />
+  <img src="./assets/header.gif" alt="Vladyslav Sirenko - IT Operations and IAM Portfolio" />
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/vladyslavsirenko/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://www.credly.com/users/vladyslav-sirenko/">Credly</a> &nbsp;·&nbsp;
-  <a href="mailto:vladyslav.sirenko@outlook.com">vladyslav.sirenko@outlook.com</a>
-</p>
+**IT Support, IT Operations, and Junior IAM** candidate based in **Warsaw, Poland** (English C1). Currently working as a QA Technician (Jira, log analysis, OS/hardware troubleshooting) and building documented Windows, Active Directory, PowerShell, and Entra ID labs.
 
-IT professional transitioning from **QA** into **IT Support, IT Operations, and Junior IAM**. Focused on hands-on Active Directory administration, PowerShell automation, Microsoft Entra ID, and access governance.
+**Focus:** User lifecycle automation (JML), Active Directory administration, MFA and Conditional Access, access reviews with remediation, and Linux troubleshooting.
 
-### Featured Labs
+**Stack:** Windows Server 2022 · Windows 10/11 · AD DS / GPO / DNS · Microsoft Entra ID · PowerShell · Ubuntu Linux · Bash · OAuth 2.0 / OIDC · VirtualBox · Git · Jira
 
-- **[IAM-Security-Lab](https://github.com/vladyslavsirenko/IAM-Security-Lab)** — Windows Server 2022 AD DC (`lab.local`), 4 PowerShell JML scripts, Microsoft Entra ID MFA & Conditional Access design (`CA001–CA004`), and a live AD/Entra access review with before/after remediation CSVs.
-- **[Linux-Operations-Lab](https://github.com/vladyslavsirenko/Linux-Operations-Lab)** — Ubuntu CLI administration, log analysis, and Bash automation scripts for IT Operations and application support.
+**Certifications:** Google Cybersecurity Professional Certificate(v.2) · CompTIA Security+ SY0-701 (In Progress)
 
-### Core Stack
+📂 **Featured Projects:**
+- **[IAM-Security-Lab](https://github.com/vladyslavsirenko/IAM-Security-Lab)** - Windows Server 2022 DC (`lab.local`), 4 PowerShell JML scripts, Entra ID MFA and Conditional Access (`CA001-CA004`), live AD/Entra access review with before/after remediation CSVs, RBAC/SoD cleanup, and OIDC trace.
+- **[Linux-Operations-Lab](https://github.com/vladyslavsirenko/Linux-Operations-Lab)** - Ubuntu CLI administration, log triage, and Bash host health-check scripts for IT Operations and application support.
 
-- **Directory & Cloud:** `Windows Server 2022` `Active Directory (AD DS / GPO / DNS)` `Microsoft Entra ID` `VirtualBox`
-- **Automation & Ops:** `PowerShell` `Ubuntu Linux` `Bash` `Git` `Jira` `DevTools`
-- **IAM & Security:** `RBAC` `JML` `SoD` `Access Reviews` `Conditional Access` `OAuth 2.0 / OIDC`
-
-### Certifications
-
-- **Completed:** [Google Cybersecurity Professional Certificate](https://www.credly.com/users/vladyslav-sirenko/) *(Dec 2026)*
-- **In Progress:** CompTIA Security+ `SY0-701` *(Target: Q1 2027)*
+📬 **Connect:** [LinkedIn](https://www.linkedin.com/in/vladyslavsirenko/) · [Credly (Verified Badges)](https://www.credly.com/users/vladyslav-sirenko/) · [vladyslav.sirenko@outlook.com](mailto:vladyslav.sirenko@outlook.com)
